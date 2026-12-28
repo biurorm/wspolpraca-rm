@@ -1,0 +1,543 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sprzedaż mieszkania lub domu w Elblągu i okolicach · Biuro RM Nieruchomości</title>
+<meta name="description" content="Zaczynamy od rozmowy o Twoim planie, dopiero potem jest cena i ogłoszenie. Zobacz trzy sprzedaże, filmy i opinie klientów Biura RM Nieruchomości.">
+<meta name="theme-color" content="#0b2e23">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+@font-face{font-family:M;src:url(img/montserrat.woff) format("woff");font-weight:100 900;font-display:swap}
+/* zmienne z system/szablony/kolory-rm.css */
+:root{--rm-ziel:#094D47;--rm-mieta:#9FE8D4;--cien:0 18px 40px rgba(6,26,20,.14);--rm-czern:#020102;--rm-ziel-przycisk:#135D54;--rm-tlo-1:#174a3b;--rm-tlo-2:#0b2e23;--rm-tlo-3:#061a14;--rm-jasne:#eef4f2;--rm-tekst:#1d2b28;--rm-tekst-2:#4f5f5b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;font-family:M,system-ui,sans-serif;color:var(--rm-tekst);font-size:17px;line-height:1.6;background:#fff;overflow-x:clip}
+img,video{max-width:100%;height:auto;display:block}
+.w{max-width:1100px;margin:0 auto;padding:0 22px}
+h1,h2,h3{line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4.2vw,42px);font-weight:900}
+h3{font-size:21px;font-weight:800}
+a{color:var(--rm-ziel-przycisk)}
+section{padding:72px 0}
+.ciemne{background:radial-gradient(ellipse at 72% 45%,var(--rm-tlo-1) 0%,var(--rm-tlo-2) 48%,var(--rm-tlo-3) 100%);color:#fff}
+.szare{background:var(--rm-jasne)}
+.pod{max-width:680px;margin:0 0 34px;font-size:18px}
+.btn{display:inline-block;background:var(--rm-ziel-przycisk);color:#fff;font:800 18px/1.3 M,system-ui,sans-serif;padding:17px 32px;border-radius:14px;border:0;text-decoration:none;cursor:pointer;box-shadow:0 10px 24px rgba(9,77,71,.28);transition:transform .15s,background-color .15s}
+.btn:hover{transform:translateY(-2px);background:var(--rm-ziel)}
+.ciemne .btn{background:var(--rm-mieta);color:var(--rm-tlo-3)}
+.ciemne .btn:hover{background:#fff}
+.btn:focus-visible,a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--rm-mieta);outline-offset:3px}
+.tel{color:var(--rm-ziel);font-weight:800;font-size:18px;white-space:nowrap}
+
+.dzwon{display:inline-flex;align-items:center;gap:14px;position:relative;font-size:23px;font-weight:900;padding:13px 28px;white-space:nowrap}
+.btn{--pr:19,93,84;animation:puls 1.8s ease-out infinite}
+.ciemne .btn,.plan .btn{--pr:159,232,212}
+.dzwon small{display:block;font-size:14px;font-weight:700}
+.dzwon svg{flex:none;animation:dzwoni 1.8s ease-in-out infinite}
+.drugi{background:#fff;color:var(--rm-ziel);border:2px solid var(--rm-ziel);padding:15px 30px}
+.drugi:hover{background:var(--rm-jasne);color:var(--rm-ziel)}
+@keyframes puls{0%{box-shadow:0 0 0 0 rgba(var(--pr),.65),0 10px 24px rgba(9,77,71,.28);scale:1}45%{scale:1.045}75%,100%{box-shadow:0 0 0 22px rgba(var(--pr),0),0 10px 24px rgba(9,77,71,.28);scale:1}}
+@keyframes dzwoni{0%,55%,100%{transform:none}8%,24%,40%{transform:rotate(-16deg)}16%,32%,48%{transform:rotate(16deg)}}
+
+/* HERO: pytania zamiast aparatu */
+.hero{padding:26px 0 64px;overflow:hidden;background:radial-gradient(ellipse at 78% 40%,#cdeee3 0%,var(--rm-jasne) 50%,#fff 100%)}
+.logo{height:46px;margin-bottom:38px}
+.hero-g{display:grid;grid-template-columns:1.15fr .95fr;gap:56px;align-items:center}
+.kicker{display:inline-block;background:#fff;border:1px solid rgba(9,77,71,.25);color:var(--rm-ziel);border-radius:30px;padding:6px 16px;font-weight:700;font-size:15px;margin-bottom:20px}
+h1{font-size:clamp(35px,5.4vw,60px);font-weight:900;letter-spacing:-.01em}
+h1 span{color:var(--rm-ziel-przycisk);display:block}
+.lead{font-size:clamp(17px,2vw,20px);font-weight:500;margin:0 0 28px}
+.akcje{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.scena{perspective:1100px;position:relative}
+.portret{position:relative;border:1px solid rgba(9,77,71,.16);border-radius:28px;box-shadow:var(--cien);transform-style:preserve-3d;transform:rotateY(var(--ry,-7deg)) rotateX(var(--rx,3deg));transition:transform .3s}
+.portret>img:first-child{border-radius:25px;width:100%}
+.podpis{position:absolute;left:6%;bottom:19%;width:29%}
+.kto{color:#fff;position:absolute;left:0;right:0;bottom:0;background:var(--rm-tlo-3);border-radius:0 0 25px 25px;padding:12px 18px;font-size:14px;line-height:1.35}
+.kto b{display:block;font-size:17px}
+.pyt{position:absolute;background:#fff;color:var(--rm-tekst);border:1px solid rgba(9,77,71,.16);border-radius:18px;padding:10px 15px;font-weight:800;font-size:15px;line-height:1.25;box-shadow:var(--cien);max-width:178px;text-wrap:balance;animation:lew 6s ease-in-out infinite}
+.pyt.a{left:-46px;top:7%;--z:70px;--o:-3deg}
+.pyt.b{right:-26px;top:38%;--z:100px;--o:3deg;animation-delay:-2s}
+.pyt.c{left:-40px;top:55%;--z:85px;--o:2deg;animation-delay:-4s}
+.pyt.d{right:-34px;top:9%;--z:80px;--o:-2deg;animation-delay:-3s}
+.pyt.e{right:-34px;top:64%;--z:75px;--o:-3deg;animation-delay:-5s}
+@keyframes lew{0%,100%{transform:translateZ(var(--z)) rotate(var(--o))}50%{transform:translateZ(var(--z)) rotate(var(--o)) translateY(-10px)}}
+
+/* FAKTY */
+.fakty{background:var(--rm-ziel);color:#fff;padding:24px 0}
+.fakty .w{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.fakty i{font-style:normal;font-variant-numeric:tabular-nums}
+.fakty b{font-size:clamp(40px,5vw,60px);font-weight:900;color:var(--rm-mieta);display:block;line-height:1.15}
+
+.cta{margin-top:40px;text-align:center}
+
+/* TRANSAKCJE */
+.trzy{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;perspective:1200px}
+.karta{background:#fff;color:var(--rm-tekst);border:1px solid rgba(9,77,71,.16);border-radius:24px;padding:24px;box-shadow:var(--cien);transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s;display:flex;flex-direction:column}
+.karta .gdzie{font-weight:700;color:var(--rm-ziel-przycisk);font-size:15px;margin:0 0 6px}
+.ceny{margin:16px 0;border-top:2px dashed #b9c7c3;border-bottom:2px dashed #b9c7c3;padding:12px 0}
+.ceny div{display:flex;justify-content:space-between;gap:10px;align-items:baseline;font-size:15px}
+.ceny dt{color:var(--rm-tekst-2)}
+.ceny dd{margin:0;font-weight:800;white-space:nowrap}
+.ceny .akt dd{font-size:23px;font-weight:900;color:var(--rm-ziel)}
+.karta p{margin:0}
+.uw{font-size:14px;color:var(--rm-tekst-2);margin:26px 0 0;max-width:760px}
+
+/* SPRZEDAŻ Z ZAGRANICY */
+.zagr{margin-top:30px;display:grid;grid-template-columns:1.25fr 1fr;border-radius:24px;overflow:hidden;box-shadow:var(--cien)}
+.zagr>div{padding:30px 32px}
+.zagr h3{font-size:26px}
+.zagr p{margin:0 0 12px}
+.zagr .gdzie{font-weight:700;color:var(--rm-mieta);font-size:15px;margin-bottom:6px}
+.zagr .os{background:#fff}
+.os dl{margin:0;display:grid;gap:14px}
+.os dt{font-size:15px;color:var(--rm-tekst-2)}
+.os dd{margin:0;font-weight:900;font-size:23px;line-height:1.2;color:var(--rm-ziel)}
+
+/* FILMY */
+.film{border:1px solid rgba(9,77,71,.16);border-radius:26px;overflow:hidden;background:#000;box-shadow:var(--cien);position:relative}
+.film video{width:100%;aspect-ratio:9/16;object-fit:cover}
+.graj{position:absolute;inset:0;border:0;background:linear-gradient(transparent 60%,rgba(0,0,0,.55));cursor:pointer;width:100%}
+.graj:before{content:"";position:absolute;left:50%;bottom:26px;width:72px;height:72px;margin-left:-36px;border-radius:50%;background:var(--rm-mieta);border:1px solid rgba(9,77,71,.16)}
+.graj:after{content:"";position:absolute;left:50%;bottom:48px;margin-left:-8px;border-left:23px solid var(--rm-czern);border-top:14px solid transparent;border-bottom:14px solid transparent}
+.film.gra .graj{display:none}
+.fopis{margin:20px 0 0;font-weight:700}
+.fopis small{display:block;font-weight:500;opacity:.8;font-size:15px}
+
+.kanaly{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-top:44px}
+.kanaly p{margin:0 10px 0 0;font-weight:800;font-size:20px}
+.kanaly a{display:inline-flex;gap:12px;align-items:center;color:#fff;text-decoration:none;font-weight:800;font-size:18px;border:2px solid var(--rm-mieta);border-radius:14px;padding:12px 24px;transition:background-color .2s,color .2s,transform .2s}
+.kanaly a:hover{background:var(--rm-mieta);color:var(--rm-tlo-3);transform:translateY(-3px)}
+
+/* ZDJĘCIA Z AKTÓW */
+.akty{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.akty img{width:100%;height:100%;object-fit:cover;border-radius:18px;border:1px solid rgba(9,77,71,.16)}
+.akty .pion{aspect-ratio:3/4}
+.akty .poz{grid-column:span 2;aspect-ratio:16/9}
+.cytaty{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px}
+blockquote{margin:0;background:#fff;border-left:6px solid var(--rm-ziel);border-radius:0 18px 18px 0;padding:20px 24px}
+blockquote p{margin:0 0 10px;font-weight:500}
+cite{font-style:normal;font-weight:800;font-size:15px}
+
+/* DROGA */
+.i3{display:block;position:relative;width:170px;height:170px;margin:-8px auto 6px}
+.i3 img{position:absolute;inset:18%;width:64%;height:64%;object-fit:contain}
+.i3 canvas{position:absolute;inset:0;width:100%;height:100%;filter:drop-shadow(0 16px 14px rgba(0,0,0,.28))}
+.jest3d img{display:none}
+.droga{list-style:none;margin:34px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.droga li{background:linear-gradient(160deg,rgba(159,232,212,.16),rgba(255,255,255,.04));border:1px solid rgba(159,232,212,.28);border-radius:24px;padding:18px 20px 24px;transform:perspective(1000px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transform-style:preserve-3d}
+.droga li>*{transform:translateZ(26px)}
+.droga p{margin:0;font-size:16px}
+.ruch .wybor.rv{transition:background-color .25s,border-color .25s,opacity .7s,translate .6s cubic-bezier(.2,.8,.2,1),box-shadow .25s}
+.ruch .wybor.rv.in:hover{translate:0 -6px}
+.ruch .droga li.rv{transition:transform .2s,opacity .7s var(--d,0s),translate .8s cubic-bezier(.2,.8,.2,1) var(--d,0s)}
+.dla{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:48px}
+.dla div{border:2px solid var(--rm-mieta);border-radius:22px;padding:22px 26px}
+.dla div+div{border-color:rgba(255,255,255,.35)}
+.dla ul{margin:0;padding:0;list-style:none}
+.dla li{margin:10px 0;padding-left:38px;position:relative}
+.dla li:before{content:"✓";position:absolute;left:0;top:0;width:26px;height:26px;border-radius:50%;background:var(--rm-mieta);color:var(--rm-tlo-3);font-weight:900;font-size:15px;line-height:26px;text-align:center}
+.dla div+div li:before{content:"✕";background:rgba(255,255,255,.18);color:#fff}
+.ruch .dla li:before{scale:0;transition:scale .45s cubic-bezier(.34,1.7,.5,1) .25s}
+.ruch .dla li:nth-child(2):before{transition-delay:.45s}.ruch .dla li:nth-child(3):before{transition-delay:.65s}
+.ruch .dla .in li:before{scale:1}
+
+/* WSZYSTKO W JEDNYM BIURZE: klikany wybór */
+.wybory{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.wybor{position:relative;font:inherit;color:inherit;text-align:center;background:var(--rm-jasne);border:3px solid transparent;border-radius:24px;padding:18px 20px 24px;cursor:pointer;transition:background-color .25s,border-color .25s,translate .25s,box-shadow .25s}
+.wybor:hover{translate:0 -6px;box-shadow:var(--cien)}
+.wybor:after{content:"+";position:absolute;right:16px;top:16px;width:32px;height:32px;border-radius:50%;background:#fff;color:var(--rm-ziel);font-weight:900;font-size:21px;line-height:32px;text-align:center}
+.wybor[aria-pressed=true]{background:#d3f3ea;border-color:var(--rm-ziel-przycisk)}
+.wybor[aria-pressed=true]:after{content:"✓";background:var(--rm-ziel-przycisk);color:#fff;font-size:17px}
+.wybor b{display:block;font-size:23px;font-weight:900;line-height:1.2}
+.wybor .o{display:block;font-size:16px}
+.plan{display:flex;gap:26px;align-items:center;justify-content:space-between;margin-top:24px;background:var(--rm-ziel);color:#fff;border-radius:24px;padding:24px 28px}
+.plan p{margin:0;font-weight:600;font-size:18px}
+.plan .btn{flex:none;background:var(--rm-mieta);color:var(--rm-tlo-3)}
+.plan .btn:hover{background:#fff}
+.plan.nowy p{animation:wplyw .45s}
+@keyframes wplyw{from{opacity:0;transform:translateY(12px)}}
+
+/* FORMULARZ */
+.form-g{display:grid;grid-template-columns:.85fr 1.15fr;gap:46px;align-items:start}
+.wybrane{background:var(--rm-jasne);border-radius:12px;padding:11px 15px;margin:0 0 18px;font-weight:700;font-size:15px}
+.form{background:#fff;color:var(--rm-tekst);border:1px solid rgba(9,77,71,.16);border-radius:26px;padding:28px;box-shadow:var(--cien)}
+.form .et{display:block;font-weight:800;font-size:17px;margin:0 0 9px}
+.form h3{font-size:25px;font-weight:900;margin:0 0 18px;outline:0}
+.form{min-height:440px;display:flex;flex-direction:column}
+.form [hidden]{display:none}
+.postep{display:flex;align-items:center;gap:14px;font-weight:700;font-size:15px;color:var(--rm-tekst-2);margin-bottom:22px;white-space:nowrap}
+.postep i{flex:1;height:8px;border-radius:8px;background:#dcebe6;overflow:hidden}
+.postep b{display:block;height:100%;width:25%;border-radius:8px;background:var(--rm-ziel-przycisk);transition:width .5s cubic-bezier(.2,.8,.2,1)}
+.krok.wejdz{animation:zprawej .4s cubic-bezier(.2,.8,.2,1)}
+.krok.wroc{animation:zlewej .4s cubic-bezier(.2,.8,.2,1)}
+@keyframes zprawej{from{opacity:0;transform:translateX(46px)}}
+@keyframes zlewej{from{opacity:0;transform:translateX(-46px)}}
+.wyb{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.wyb button{font:inherit;font-weight:700;color:inherit;text-align:left;background:var(--rm-jasne);border:2px solid transparent;border-radius:16px;padding:20px 18px;cursor:pointer;line-height:1.3;transition:background-color .2s,border-color .2s,transform .2s}
+.wyb button:hover{border-color:var(--rm-ziel-przycisk);transform:translateY(-3px)}
+.wyb button[aria-pressed=true]{background:#d3f3ea;border-color:var(--rm-ziel-przycisk)}
+.ile24{text-align:center;font-weight:800;color:var(--rm-ziel);margin:18px 0 0}
+.skrot{margin:-8px 0 18px;color:var(--rm-tekst-2);font-size:15px}
+.wstecz{align-self:flex-start;margin-top:auto;padding:18px 0 0;font:inherit;font-weight:700;font-size:15px;color:var(--rm-ziel-przycisk);background:none;border:0;cursor:pointer}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form input[type=text],.form input[type=tel]{width:100%;font:inherit;padding:12px 14px;border:2px solid #8fa39d;border-radius:12px}
+.zg{display:flex;gap:10px;font-size:14px;line-height:1.45;margin:18px 0}
+.zg input{width:22px;height:22px;flex:none;margin:0;accent-color:var(--rm-ziel-przycisk)}
+.form .btn{width:100%}
+.blad{color:#b3261e;font-weight:700;margin:12px 0 0}
+.blad:empty{display:none}
+.drobne{font-size:13px;color:var(--rm-tekst-2);margin:14px 0 0}
+
+details{border-bottom:2px solid #d5e0dd;padding:15px 0}
+summary{font-weight:800;font-size:18px;cursor:pointer}
+details p{margin:10px 0 0}
+.cookie{position:fixed;left:12px;right:12px;bottom:12px;max-width:540px;margin:auto;background:#fff;color:var(--rm-tekst);border-radius:18px;box-shadow:0 18px 50px rgba(6,26,20,.35);padding:18px 20px;z-index:20;font-size:14px;line-height:1.5}
+.cookie div{display:flex;gap:10px;margin-top:12px}
+.cookie button{flex:1;font:inherit;font-weight:800;padding:12px;border-radius:12px;border:2px solid var(--rm-ziel-przycisk);background:#fff;color:var(--rm-ziel);cursor:pointer}
+footer{background:var(--rm-tlo-3);color:#cfd8d6;font-size:14px;padding:30px 0 100px}
+footer a{color:var(--rm-mieta)}
+.mob{display:none}
+
+@media(max-width:860px){
+  section{padding:54px 0}
+  .hero{padding:22px 0 50px}
+  .logo{margin-bottom:26px}
+  .hero-g,.trzy,.form-g,.dla,.cytaty,.zagr{grid-template-columns:1fr}
+  .hero-g{gap:40px}
+  .scena{max-width:400px;margin:0 auto;padding:0 10px}
+  .pyt{font-size:12.5px;max-width:118px;padding:7px 10px;border-radius:13px}.pyt.d{right:-10px;top:4%}.pyt.b{top:31%}.pyt.e{right:-10px;top:56%}
+  .pyt.a{left:-14px}.pyt.b{right:-10px}.pyt.c{left:-14px;top:40%}.podpis{bottom:25%}
+  .fakty .w{gap:10px}.fakty b{font-size:32px}.fakty span{font-size:13px;line-height:1.3;display:block}
+  .filmy{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -22px;padding:0 22px 18px;gap:18px}
+  .filmy>div{flex:0 0 74%;scroll-snap-align:center}
+  .akty{grid-template-columns:1fr 1fr;gap:10px;grid-auto-flow:dense}
+  .droga,.wybory{grid-template-columns:1fr;gap:16px}
+  .droga li,.wybor{display:grid;grid-template-columns:112px 1fr;column-gap:14px;align-content:center;text-align:left}
+  .droga .i3,.wybor .i3{width:112px;height:112px;margin:0;grid-row:span 2;align-self:center}
+  .droga h3,.wybor b{align-self:end}
+  .wybor{padding:12px 46px 12px 12px}
+  .plan{flex-direction:column;align-items:stretch;text-align:center}
+  .form{padding:22px 18px;min-height:400px}
+  .form h3{font-size:22px}.wyb{gap:10px}.wyb button{padding:17px 13px;font-size:16px}
+  .mob{display:grid;grid-template-columns:1fr 1.15fr;gap:10px;position:fixed;left:12px;right:12px;bottom:12px;z-index:9}
+  .mob .btn{font-size:16px;padding:15px 8px;text-align:center;justify-content:center;gap:8px}
+  .mob[hidden]{display:none}
+}
+@media(max-width:480px){.r2{grid-template-columns:1fr}}
+
+/* wejścia grają przy każdym pojawieniu się na ekranie */
+.ruch .rv{opacity:0;translate:0 60px;transition:opacity .7s,translate .8s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s)}
+.ruch .rv.gora{translate:0 -60px}
+.ruch .rv.in{opacity:1;translate:none}
+.ruch .karta.rv{transition:transform .25s,opacity .7s var(--d,0s),translate .8s cubic-bezier(.2,.8,.2,1) var(--d,0s)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.pyt{transform:rotate(var(--o))}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="w">
+    <img class="logo" src="img/logo-zielone.svg" alt="Biuro RM Nieruchomości">
+    <div class="hero-g">
+      <div>
+        <div class="kicker rv">Sprzedaż mieszkań i domów · Elbląg i okolice</div>
+        <h1 class="rv">Na pierwsze spotkanie nie biorę aparatu. <span>Biorę pytania.</span></h1>
+        <p class="lead rv">Zdjęcia, dron i ogłoszenie przyjdą później. Najpierw chcę wiedzieć, po co sprzedajesz, na kiedy i co ma być potem. Od tego zależy cena, termin i cały plan sprzedaży.</p>
+        <div class="akcje rv"><a class="btn dzwon" href="tel:+48668169986"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02z"/></svg><span><small>Zadzwoń od razu</small>668 169 986</span></a><a class="btn drugi" href="#rozmowa">Umów rozmowę</a></div>
+      </div>
+      <div class="scena rv">
+        <div class="portret" data-tilt="7">
+          <img src="img/rafal-zdjecie.webp" alt="Rafał Lenart, Założyciel Biura RM Nieruchomości" width="1440" height="1640">
+          <img class="podpis" src="img/podpis-rafal.png" alt="">
+          <div class="kto"><b>Rafał Lenart</b>Założyciel Biura RM Nieruchomości, agent nieruchomości</div>
+          <div class="pyt a">Dlaczego sprzedajesz?</div>
+          <div class="pyt b">Kiedy możesz przekazać mieszkanie?</div>
+          <div class="pyt c">Czy stan prawny jest uregulowany?</div>
+          <div class="pyt d">Gdzie zamieszkasz potem?</div>
+          <div class="pyt e">Na kiedy potrzebujesz pieniędzy?</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="fakty"><div class="w">
+  <div class="rv"><b><i data-licz="5.0">5,0</i></b><span>średnia z <i data-licz="67">67</i> opinii w Google</span></div>
+  <div class="rv"><b><i data-licz="200">200</i>+</b><span>udanych transakcji</span></div>
+  <div class="rv"><b><i data-licz="8">8</i> lat</b><span>doświadczenia w sprzedaży</span></div>
+</div></div>
+
+<section class="szare">
+  <div class="w">
+    <h2 class="rv">Cztery mieszkania, cztery różne sprzedaże</h2>
+    <p class="pod rv">W Elblągu duży metraż, cena wyższa niż w ogłoszeniu i mieszkanie do remontu. W Braniewie sprzedaż dla właścicieli, którzy mieszkają za granicą. Wszystkie z 2026 roku.</p>
+    <div class="trzy">
+      <article class="karta rv" data-tilt="5">
+        <p class="gdzie">ul. Słoneczna · 94,5 m²</p>
+        <h3>Duże, więc miało długo czekać</h3>
+        <dl class="ceny"><div><dt>Cena ofertowa</dt><dd>719 000 zł</dd></div><div class="akt"><dt>Sprzedane za</dt><dd>719 000 zł</dd></div></dl>
+        <p>„Obawiałem się, że znalezienie odpowiedniego kupca może trochę potrwać. Pan Rafał znalazł klienta jeszcze zanim ogłoszenie oficjalnie trafiło na rynek.” <b>Adrian, sprzedający</b></p>
+      </article>
+      <article class="karta rv" data-tilt="5" style="--d:.12s">
+        <p class="gdzie">ul. Fromborska · 46 m²</p>
+        <h3>W akcie więcej niż w ofercie</h3>
+        <dl class="ceny"><div><dt>Cena ofertowa</dt><dd>495 000 zł</dd></div><div class="akt"><dt>Sprzedane za</dt><dd>500 000 zł</dd></div></dl>
+        <p>Klienta znaleźliśmy po 50 dniach. Kwota w akcie notarialnym jest o 5 000 zł wyższa od ceny ofertowej.</p>
+      </article>
+      <article class="karta rv" data-tilt="5" style="--d:.24s">
+        <p class="gdzie">al. Piłsudskiego · 58 m²</p>
+        <h3>Do remontu i w cenie ofertowej</h3>
+        <dl class="ceny"><div><dt>Cena ofertowa</dt><dd>365 000 zł</dd></div><div class="akt"><dt>Sprzedane za</dt><dd>365 000 zł</dd></div></dl>
+        <p>Klienta znaleźliśmy po 47 dniach. Stare wnętrze to dla części kupujących zaleta: urządzą je po swojemu.</p>
+      </article>
+    </div>
+    <article class="zagr rv">
+      <div class="ciemne">
+        <p class="gdzie">Braniewo, ul. Armii Krajowej · 48,9 m²</p>
+        <h3>Właściciele za granicą, mieszkanie w Braniewie</h3>
+        <p>Trzy pokoje do generalnego remontu i sprzedający, którzy mieszkają w innym kraju. Kredyt kupującego prowadził nasz ekspert kredytowy, więc na bieżąco wiedzieliśmy, na jakim etapie jest bank.</p>
+        <p>Dla nas to normalna sprzedaż. Osobom z zagranicy pomagaliśmy już wiele razy.</p>
+      </div>
+      <div class="os"><dl>
+        <div><dt>Kupujący znaleziony po</dt><dd>15 dniach</dd></div>
+        <div><dt>Akt notarialny</dt><dd>14 grudnia 2026</dd></div>
+        <div><dt>Właściciele</dt><dd>mieszkają za granicą</dd></div>
+      </dl></div>
+    </article>
+    <p class="uw">Cena ofertowa to ostatnia cena przed sprzedażą. To wybrane przykłady, każda sprzedaż przebiega inaczej i wyniku nie obiecujemy z góry.</p>
+    <div class="cta rv"><a class="btn" href="#rozmowa">Umów rozmowę</a></div>
+  </div>
+</section>
+
+<section class="ciemne">
+  <div class="w">
+    <h2 class="rv">Posłuchaj, zanim zadzwonisz</h2>
+    <p class="pod rv">Trzy krótkie filmy. Po nich będziesz wiedzieć, czy chcesz ze mną rozmawiać.</p>
+    <div class="trzy filmy">
+      <div class="rv"><div class="film"><video src="wideo/rozmowa.mp4" poster="wideo/rozmowa.webp" preload="none" playsinline></video><button class="graj" aria-label="Odtwórz film: Najpierw rozmowa, nie aparat"></button></div><p class="fopis">Najpierw rozmowa, nie aparat<small>Dlaczego zaczynam od pytań · 69&nbsp;s</small></p></div>
+      <div class="rv" style="--d:.12s"><div class="film"><video src="wideo/czekac.mp4" poster="wideo/czekac.webp" preload="none" playsinline></video><button class="graj" aria-label="Odtwórz film: Wystawić i czekać"></button></div><p class="fopis">Wystawić i czekać?<small>Dla kogo nie pracujemy · 24&nbsp;s</small></p></div>
+      <div class="rv" style="--d:.24s"><div class="film"><video src="wideo/umowa.mp4" poster="wideo/umowa.webp" preload="none" playsinline></video><button class="graj" aria-label="Odtwórz film: Nie każdą umowę podpisuję"></button></div><p class="fopis">Nie każdą umowę podpisuję<small>Kiedy odmawiam współpracy · 27&nbsp;s</small></p></div>
+    </div>
+    <div class="kanaly rv">
+      <p>Więcej filmów znajdziesz na naszych kanałach</p>
+      <a href="https://www.youtube.com/@rmnieruchomosci" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.3V8.7l5.8 3.3z"/></svg>YouTube</a>
+      <a href="https://www.tiktok.com/@rmnieruchomosci" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M16.5 2h-3.4v13.4a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9.1a6.4 6.4 0 1 0 5.4 6.3V8.6A7.9 7.9 0 0 0 21 10V6.6a4.6 4.6 0 0 1-4.5-4.6z"/></svg>TikTok</a>
+    </div>
+    <div class="cta rv"><a class="btn" href="#rozmowa">Umów rozmowę</a></div>
+  </div>
+</section>
+
+<section class="szare">
+  <div class="w">
+    <h2 class="rv">Te zdjęcia robimy na końcu</h2>
+    <p class="pod rv">U notariusza, z aktem w ręku.</p>
+    <div class="akty">
+      <img class="pion rv" src="img/akt-01.webp" alt="Rafał Lenart z klientami w kancelarii notarialnej" loading="lazy">
+      <img class="poz rv" src="img/akt-11.webp" alt="Rafał Lenart z klientami w kancelarii notarialnej" loading="lazy">
+      <img class="pion rv" src="img/akt-03.webp" alt="Rafał Lenart z klientami w kancelarii notarialnej" loading="lazy">
+      <img class="pion rv" src="img/akt-13.webp" alt="Rafał Lenart z klientami w kancelarii notarialnej" loading="lazy">
+      <img class="poz rv" src="img/akt-12.webp" alt="Rafał Lenart z klientami w kancelarii notarialnej" loading="lazy">
+      <img class="pion rv" src="img/akt-10.webp" alt="Rafał Lenart z klientami w kancelarii notarialnej" loading="lazy">
+    </div>
+    <div class="cytaty">
+      <blockquote class="rv"><p>„Mieszkanie udało się sprzedać w zaledwie 2–3 miesiące, dokładnie za ustaloną wcześniej kwotę.”</p><cite>Paweł Łastowski</cite></blockquote>
+      <blockquote class="rv"><p>„Najbardziej zaskakująca była możliwość zdalnego załatwienia sprawy, gdyż nie przebywam na terenie kraju.”</p><cite>Robert Lewandowski</cite></blockquote>
+      <blockquote class="rv"><p>„Moje mieszkanie otrzymało świetne zdjęcia, ujęcia z drona, rzuty i aranżacje wnętrz, było nie do poznania.”</p><cite>Marcin Pszenny</cite></blockquote>
+      <blockquote class="rv"><p>„Był ze mną aż do momentu przekazania kluczy, dbając o każdy szczegół.”</p><cite>Sławomir Bobko, sprzedaż domu</cite></blockquote>
+    </div>
+    <p class="uw">Fragmenty opinii z Google. <a href="https://rmnieruchomosci.pl/referencje/">Przeczytaj całe opinie</a></p>
+    <div class="cta rv"><a class="btn" href="#rozmowa">Umów rozmowę</a></div>
+  </div>
+</section>
+
+<section class="ciemne">
+  <div class="w">
+    <h2 class="rv">Od pytań do kluczy</h2>
+    <ol class="droga">
+      <li class="rv" data-karta data-tilt="9"><span class="i3" data-ikona="rozmowa"><img src="img/speech_balloon.webp" alt=""></span><h3>Rozmowa</h3><p>Ustalamy cel, termin i najniższą cenę, na jaką się zgadzasz.</p></li>
+      <li class="rv" data-karta data-tilt="9" style="--d:.1s"><span class="i3" data-ikona="waga"><img src="img/balance_scale.webp" alt=""></span><h3>Cena z aktów</h3><p>Sprawdzam, ile kupujący naprawdę zapłacili w okolicy. Ogłoszenia pokazują tylko, ile ktoś chciałby dostać.</p></li>
+      <li class="rv" data-karta data-tilt="9" style="--d:.2s"><span class="i3" data-ikona="aparat"><img src="img/house_with_garden.webp" alt=""></span><h3>Oferta</h3><p>Teraz wyjmuję aparat. Zdjęcia, rzut, opis, portale i reklama. Telefony odbieramy my.</p></li>
+      <li class="rv" data-karta data-tilt="9" style="--d:.3s"><span class="i3" data-ikona="klucz"><img src="img/key.webp" alt=""></span><h3>Akt i klucze</h3><p>Negocjujemy, przygotowujemy dokumenty i jesteśmy przy podpisie oraz przekazaniu mieszkania.</p></li>
+    </ol>
+    <div class="dla">
+      <div class="rv"><h3>Dogadamy się, jeśli</h3><ul><li>chcesz jednej osoby, która odpowiada za całą sprzedaż</li><li>wolisz cenę opartą na danych niż obietnicę</li><li>podpiszesz umowę na wyłączność</li></ul></div>
+      <div class="rv"><h3>Lepiej poszukaj kogoś innego, jeśli</h3><ul><li>chcesz tylko wystawić ogłoszenie i czekać</li><li>wybierzesz biuro, które poda najwyższą kwotę bez pokrycia</li><li>chcesz dać ofertę kilku biurom naraz</li></ul></div>
+    </div>
+    <div class="cta rv"><a class="btn" href="#rozmowa">Umów rozmowę</a></div>
+  </div>
+</section>
+
+<section>
+  <div class="w">
+    <h2 class="rv">Wszystko załatwisz w jednym biurze</h2>
+    <p class="pod rv">Kliknij, czego potrzebujesz. Możesz wybrać więcej niż jedno.</p>
+    <div class="wybory" id="wybory">
+      <button type="button" class="wybor rv" data-karta data-w="sprzedaż" aria-pressed="true"><span class="i3" data-ikona="klucz"><img src="img/key.webp" alt=""></span><b>Sprzedaję</b><span class="o">obecne mieszkanie</span></button>
+      <button type="button" class="wybor rv" data-karta data-w="zakup" aria-pressed="false"><span class="i3" data-ikona="dom"><img src="img/house_with_garden.webp" alt=""></span><b>Kupuję</b><span class="o">nowe mieszkanie lub dom</span></button>
+      <button type="button" class="wybor rv" data-karta data-w="finansowanie" aria-pressed="false"><span class="i3" data-ikona="bank"><img src="img/bank.webp" alt=""></span><b>Finansuję</b><span class="o">zakup z ekspertem kredytowym</span></button>
+    </div>
+    <div class="plan rv" id="plan"><p aria-live="polite">Prowadzimy sprzedaż od pierwszej rozmowy do przekazania kluczy.</p><a class="btn" href="#rozmowa">Umów rozmowę</a></div>
+  </div>
+</section>
+
+<section id="rozmowa" class="szare">
+  <div class="w form-g">
+    <div class="rv">
+      <h2>Trzy pytania na początek</h2>
+      <p>Odpowiedz i zostaw numer. <b>Oddzwonimy w ciągu 24 godzin.</b> <b>Rozmowa jest bezpłatna</b> i do niczego nie zobowiązuje.</p>
+      <p>Wolisz od razu porozmawiać?<br><a href="tel:+48668169986" style="font-weight:900;font-size:26px">668 169 986</a></p>
+      <p>Biuro: ul. Szarych Szeregów 2C, Elbląg</p>
+    </div>
+    <form class="form rv" id="form" novalidate>
+      <p class="wybrane"><span id="wybrane">Rozmawiamy o: sprzedaż</span> <a href="#wybory">Zmień</a></p>
+      <div class="postep"><span id="ktory">Pytanie 1 z 3</span><i><b id="pasek"></b></i></div>
+      <div id="pytanie" class="krok"><h3 id="tresc" tabindex="-1">Co chcesz sprzedać?</h3><div class="wyb" id="opcje"></div></div>
+      <div id="dane" class="krok" hidden>
+      <h3 id="tresc4" tabindex="-1">Na jaki numer oddzwonić?</h3>
+      <p class="skrot" id="skrot"></p>
+      <div style="position:absolute;left:-9999px" aria-hidden="true"><label for="www">Nie wypełniaj</label><input id="www" type="text" tabindex="-1" autocomplete="off"></div>
+      <div class="r2"><div><label class="et" for="imie">Imię</label><input id="imie" type="text" autocomplete="given-name" maxlength="60"></div><div><label class="et" for="telefon">Telefon</label><input id="telefon" type="tel" autocomplete="tel" inputmode="tel" maxlength="20"></div></div>
+      <label class="zg"><input type="checkbox" id="zgoda"><span>Zgadzam się na kontakt telefoniczny Biura RM Nieruchomości w sprawie mojego zgłoszenia.</span></label>
+      <button class="btn" type="submit">Umów rozmowę</button>
+      <p class="blad" id="blad" role="alert"></p>
+      <p class="ile24">Oddzwonimy w ciągu 24 godzin.</p>
+      <p class="drobne">Administratorem danych jest Biuro RMNieruchomości Sp. z o.o., ul. Szarych Szeregów 2C, Elbląg. Numer wykorzystamy do rozmowy o Twoim zgłoszeniu, zgodę możesz wycofać w każdej chwili. <a href="https://rmnieruchomosci.pl/polityka-prywatnosci/">Polityka prywatności</a></p>
+      </div>
+      <button type="button" class="wstecz" id="wstecz" hidden>← Wróć do poprzedniego pytania</button>
+    </form>
+  </div>
+</section>
+
+<section>
+  <div class="w" style="max-width:820px">
+    <h2 class="rv">Zanim zadzwonisz</h2>
+    <details class="rv"><summary>Ile kosztuje sprzedaż z biurem?</summary><p>To zależy od sytuacji: jaka to nieruchomość, jaki ma stan prawny i co trzeba przygotować do sprzedaży. Warunki poznasz na rozmowie, zanim cokolwiek podpiszesz. Rozmowa jest bezpłatna.</p></details>
+    <details class="rv"><summary>Dlaczego tylko umowa na wyłączność?</summary><p>Bo wtedy jedna osoba odpowiada za cenę, reklamę i rozmowy z kupującymi. Gdy to samo mieszkanie wisi w kilku biurach w różnych cenach, kupujący negocjuje od najniższej.</p></details>
+    <details class="rv"><summary>Czy stracę kontrolę nad sprzedażą?</summary><p>Nie. Cenę, jej zmianę i wybór kupującego zatwierdzasz Ty. Dostajesz od nas informacje o prezentacjach i o tym, co mówią oglądający.</p></details>
+    <details class="rv"><summary>Mieszkanie ma kredyt albo jest po spadku. Czy to problem?</summary><p>Takie mieszkania też się sprzedaje. Na pierwszej rozmowie ustalimy, jakich dokumentów potrzeba i od czego zacząć.</p></details>
+    <details class="rv"><summary>Mieszkam za granicą. Dam radę sprzedać?</summary><p>Tak, takie transakcje są u nas normą. Wielokrotnie pomogliśmy już osobom z zagranicy. Powiedz o tym na początku, a ustalimy, jakie dokumenty przygotować i czy przyjedziesz na akt, czy podpisze go Twój pełnomocnik.</p></details>
+    <div class="cta rv"><a class="btn" href="#rozmowa">Umów rozmowę</a></div>
+  </div>
+</section>
+
+<section class="ciemne" style="text-align:center">
+  <div class="w">
+    <h2 class="rv">Aparat poczeka. <span style="color:var(--rm-mieta)">Najpierw porozmawiajmy.</span></h2>
+    <p class="pod rv" style="margin-inline:auto">Powiesz mi, co chcesz osiągnąć, a ja powiem, jak bym to zrobił.</p>
+    <a class="btn" href="#rozmowa">Umów rozmowę</a>
+  </div>
+</section>
+
+<footer><div class="w"><b style="color:#fff">Biuro RM Nieruchomości</b> · ul. Szarych Szeregów 2C, Elbląg · <a href="tel:+48668169986">668 169 986</a> · <a href="https://rmnieruchomosci.pl">rmnieruchomosci.pl</a><br>Usługi pośrednictwa kredytowego świadczą współpracujący z biurem pośrednicy kredytowi wpisani do rejestru KNF.<br><small>Ikony: Microsoft Fluent Emoji (licencja MIT).</small></div></footer>
+<div class="mob" id="mob"><a class="btn dzwon" href="tel:+48668169986"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02z"/></svg><span>Zadzwoń</span></a><a class="btn drugi" href="#rozmowa">Umów rozmowę</a></div>
+
+<div class="cookie" id="cookie" hidden>Używamy plików cookie Meta, żeby mierzyć, czy nasze reklamy działają. Możesz się nie zgodzić, strona zadziała tak samo. <a href="https://rmnieruchomosci.pl/polityka-prywatnosci/">Polityka prywatności</a><div><button type="button" id="ck-tak">Zgadzam się</button><button type="button" id="ck-nie">Tylko niezbędne</button></div></div>
+
+<script>
+(function(){
+  var $=function(s){return document.querySelector(s)},A=function(s){return [].slice.call(document.querySelectorAll(s))};
+  var spokoj=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  if('IntersectionObserver' in window){
+    if(!spokoj){
+      document.documentElement.classList.add('ruch');
+      var o=new IntersectionObserver(function(w){w.forEach(function(e){var c=e.target.classList;c.toggle('in',e.isIntersecting);if(!e.isIntersecting)c.toggle('gora',e.boundingClientRect.top<0)})});
+      A('.rv').forEach(function(e){o.observe(e)});
+    }
+    // wchodzi od dołu przy przewijaniu w dół i od góry przy powrocie, za każdym razem
+    // dolny przycisk chowa się przy hero i przy formularzu
+    var widac=new Set(),m=$('#mob');
+    var p=new IntersectionObserver(function(w){w.forEach(function(e){widac[e.isIntersecting?'add':'delete'](e.target)});m.hidden=widac.size>0});
+    p.observe($('.akcje'));p.observe($('#form'));
+  }
+  if(!spokoj&&matchMedia('(hover:hover)').matches)A('[data-tilt]').forEach(function(k){
+    var s=+k.dataset.tilt;
+    k.addEventListener('mousemove',function(e){var r=k.getBoundingClientRect();k.style.setProperty('--ry',((e.clientX-r.left)/r.width-.5)*2*s+'deg');k.style.setProperty('--rx',-((e.clientY-r.top)/r.height-.5)*2*s+'deg')});
+    k.addEventListener('mouseleave',function(){k.style.removeProperty('--ry');k.style.removeProperty('--rx')});
+  });
+  // licznik: rusza od zera za każdym razem, gdy pasek wjeżdża na ekran
+  if(!spokoj&&'IntersectionObserver' in window){
+    var LICZ=A('[data-licz]'),nr=0;
+    var pisz=function(e,x){e.textContent=e.dataset.licz.indexOf('.')>0?x.toFixed(1).replace('.',','):Math.round(x)};
+    new IntersectionObserver(function(w){
+      var moj=++nr,start=0;
+      if(!w[w.length-1].isIntersecting){LICZ.forEach(function(e){pisz(e,0)});return}
+      requestAnimationFrame(function k(t){if(moj!==nr)return;start=start||t;var p=Math.min(1,(t-start)/1800),v=1-Math.pow(1-p,3);LICZ.forEach(function(e){pisz(e,e.dataset.licz*v)});if(p<1)requestAnimationFrame(k)});
+    },{threshold:.3}).observe($('.fakty'));
+  }
+  // jeden film naraz
+  A('.film').forEach(function(f){var v=f.querySelector('video');
+    f.querySelector('.graj').onclick=function(){A('video').forEach(function(x){if(x!==v)x.pause()});f.classList.add('gra');v.controls=true;v.play();v.focus()};
+    v.addEventListener('ended',function(){f.classList.remove('gra');v.controls=false;v.load()});
+  });
+  // wybór usług: zmienia opis i przechodzi do formularza
+  var OPIS={'sprzedaż':'Prowadzimy sprzedaż od pierwszej rozmowy do przekazania kluczy.','zakup':'Szukamy z Tobą mieszkania i sprawdzamy dokumenty, zanim cokolwiek podpiszesz.','finansowanie':'Nasz ekspert kredytowy porówna oferty wielu banków i przeprowadzi Cię przez wniosek.','sprzedaż,zakup':'Układamy sprzedaż i zakup w jeden plan, żeby oba terminy do siebie pasowały.','sprzedaż,finansowanie':'Sprzedajemy obecne mieszkanie, a ekspert kredytowy w tym czasie rozmawia z Tobą o finansowaniu kolejnego.','zakup,finansowanie':'Najpierw rozmowa z ekspertem kredytowym o budżecie, potem oglądanie mieszkań, które się w nim mieszczą.','sprzedaż,zakup,finansowanie':'Sprzedaż, zakup i kredyt w jednym planie. Jedno biuro pilnuje, żeby wszystko się zgrało.','':'Kliknij przynajmniej jedną kartę, a powiem Ci, jak możemy pomóc.'};
+  A('.wybor').forEach(function(k){k.addEventListener('click',function(){
+    k.setAttribute('aria-pressed',k.getAttribute('aria-pressed')!=='true');
+    var w=A('.wybor[aria-pressed=true]').map(function(x){return x.dataset.w}),pl=$('#plan');
+    pl.querySelector('p').textContent=OPIS[w.join()];pl.classList.remove('nowy');void pl.offsetWidth;pl.classList.add('nowy');
+    if(window.rmFormularz)window.rmFormularz(w)
+  })});
+  // modele 3D dociągają się dopiero, gdy użytkownik zbliża się do sekcji
+  if('IntersectionObserver' in window){var d3=new IntersectionObserver(function(w){if(!w.some(function(e){return e.isIntersecting}))return;d3.disconnect();var s=document.createElement('script');s.src='ikony3d.js';document.body.append(s)},{rootMargin:'900px'});A('.droga,#wybory').forEach(function(e){d3.observe(e)})}
+  // FORMULARZ KROK PO KROKU: jedno pytanie na ekranie, pytania zależą od wyboru usług
+  var KIEDY=['Na kiedy?',['Jak najszybciej','Do 3 miesięcy','Później','Jeszcze się zastanawiam']],GDZIE=['Elbląg','Okolice Elbląga','Inna miejscowość'];
+  var ZESTAW={
+    sprzedaz:[['Co chcesz sprzedać?',['Mieszkanie','Dom','Działkę','Lokal lub inne']],['Gdzie jest nieruchomość?',GDZIE],KIEDY],
+    zakup:[['Czego szukasz?',['Mieszkania','Domu','Działki','Lokalu lub czegoś innego']],['Gdzie szukasz?',GDZIE],KIEDY],
+    finansowanie:[['Co chcesz sfinansować?',['Zakup mieszkania','Zakup domu','Budowę domu','Jeszcze nie wiem']],['Masz już wybraną nieruchomość?',['Mam wybraną','Jeszcze szukam']],KIEDY]
+  };
+  var form=$('#form'),rodzaj='sprzedaz',uslugi=['sprzedaż'],krok=0,odp=[];
+  function pokaz(ruch){
+    var ost=krok===3,q=ZESTAW[rodzaj][krok],el=ost?$('#dane'):$('#pytanie');
+    $('#pytanie').hidden=ost;$('#dane').hidden=!ost;$('#wstecz').hidden=!krok;$('#blad').textContent='';
+    $('#ktory').textContent=ost?'Ostatni krok':'Pytanie '+(krok+1)+' z 3';$('#pasek').style.width=(krok+1)*25+'%';
+    if(ost)$('#skrot').textContent=odp.join(' · ');
+    else{$('#tresc').textContent=q[0];var o=$('#opcje');o.textContent='';q[1].forEach(function(x){var b=document.createElement('button');b.type='button';b.textContent=x;b.setAttribute('aria-pressed',odp[krok]===x);b.onclick=function(){odp[krok]=x;krok++;pokaz('wejdz')};o.append(b)})}
+    if(ruch){el.classList.remove('wejdz','wroc');void el.offsetWidth;el.classList.add(ruch);el.querySelector('h3').focus({preventScroll:true})}
+  }
+  $('#wstecz').onclick=function(){krok--;pokaz('wroc')};
+  window.rmFormularz=function(w){
+    if(!form.contains($('#pytanie')))return;
+    uslugi=w.length?w:['sprzedaż'];$('#wybrane').textContent='Rozmawiamy o: '+uslugi.join(', ');
+    var r=uslugi.indexOf('sprzedaż')>=0?'sprzedaz':uslugi.indexOf('zakup')>=0?'zakup':'finansowanie';
+    if(r!==rodzaj){rodzaj=r;krok=0;odp=[];pokaz()}
+  };
+  pokaz();
+  // WYSYŁKA: Google Apps Script na koncie biuro@ (zgloszenia-mail.gs) wysyła mail. Pusty adres = podgląd, nic nie wychodzi.
+  var WYSYLKA='https://script.google.com/macros/s/AKfycby0iof9vYUuKgV7nmEoTm0eLAQCTtQqsrYiPQrZlL7iBlpBeT6_TtztFhBGmqoqEhM/exec',otwarto=Date.now(),wysyla=false;
+  function zrodlo(){var q=new URLSearchParams(location.search);return ['utm_source','utm_campaign','utm_content'].map(function(k){return q.get(k)}).filter(Boolean).join('/').slice(0,90)}
+  function dziekujemy(im){form.innerHTML='<h3 tabindex="-1"></h3><p>Mamy Twoje zgłoszenie. <b>Oddzwonimy w ciągu 24 godzin.</b></p><p>Wolisz nie czekać? <a href="tel:+48668169986"><b>668 169 986</b></a></p>';var h=form.querySelector('h3');h.textContent='Dziękujemy, '+im+'!';h.focus({preventScroll:true});form.scrollIntoView({block:'center',behavior:spokoj?'auto':'smooth'})}
+  form.addEventListener('submit',function(e){
+    e.preventDefault();if(krok<3||wysyla)return;
+    var im=$('#imie').value.trim(),tel=$('#telefon').value.replace(/\D/g,'').replace(/^48(?=\d{9}$)/,''),b=$('#blad'),g=form.querySelector('[type=submit]');
+    b.textContent=im.length<2?'Wpisz imię.':tel.length!==9?'Wpisz numer telefonu, 9 cyfr.':!$('#zgoda').checked?'Zaznacz zgodę, żebyśmy mogli oddzwonić.':'';
+    if(b.textContent)return;
+    if($('#www').value||Date.now()-otwarto<3000)return dziekujemy(im); // automat, nie człowiek
+    if(!WYSYLKA){form.innerHTML='<h3>Podgląd działa</h3><p>Wysyłka nie jest jeszcze podpięta, więc nic nie zostało wysłane.</p>';return}
+    var d=new FormData();
+    d.append('imie',im);d.append('telefon',tel);d.append('zgoda','1');d.append('uslugi',uslugi.join(', '));d.append('odpowiedzi',odp.join(', '));d.append('zrodlo',zrodlo());
+    wysyla=true;g.disabled=true;g.textContent='Wysyłam…';
+    fetch(WYSYLKA,{method:'POST',body:d}).then(function(r){return r.json()}).then(function(r){
+      if(!r.ok)throw new Error('odrzucone');
+      if(window.fbq)fbq('track','Lead',{content_name:'Strona sprzedaż'});
+      dziekujemy(im);
+    }).catch(function(x){console.warn('formularz',x.message);wysyla=false;g.disabled=false;g.textContent='Umów rozmowę';b.textContent='Nie udało się wysłać. Spróbuj jeszcze raz albo zadzwoń: 668 169 986.'});
+  });
+  // PIKSEL META: wczytuje się dopiero po zgodzie
+  function pamiec(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+  function piksel(){
+    if(window.fbq)return;
+    !function(f,b,e,v,n,t,s){n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init','1686041022234729');fbq('track','PageView');
+  }
+  var ck=$('#cookie');
+  if(pamiec('rm_cookie')==='tak')piksel();else if(!pamiec('rm_cookie'))ck.hidden=false;
+  $('#ck-tak').onclick=function(){pamiec('rm_cookie','tak');ck.hidden=true;piksel()};
+  $('#ck-nie').onclick=function(){pamiec('rm_cookie','nie');ck.hidden=true};
+})();
+</script>
+</body>
+</html>
