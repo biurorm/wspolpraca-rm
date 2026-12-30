@@ -161,6 +161,24 @@ cite{font-style:normal;font-weight:800;font-size:15px}
 .plan.nowy p{animation:wplyw .45s}
 @keyframes wplyw{from{opacity:0;transform:translateY(12px)}}
 
+/* BIURO: zaproszenie na kawę */
+.biuro{position:relative;padding:72px 0;min-height:100vh;min-height:100svh;display:flex;align-items:center;overflow:hidden;background:var(--rm-tlo-3);color:#fff}
+.biuro .f{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 50%}
+.biuro:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 38%,rgba(6,26,20,.7) 82%),linear-gradient(0deg,rgba(6,26,20,.5),transparent 30%)}
+.biuro .w{position:relative;z-index:2;width:100%}
+.wizyt{margin-left:auto;width:min(500px,100%);padding:40px;border-radius:28px;border:1px solid rgba(159,232,212,.3);background:linear-gradient(150deg,rgba(15,66,52,.88),rgba(6,26,20,.88));-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);box-shadow:0 40px 80px rgba(0,0,0,.4)}
+.wizyt h2{font-size:clamp(30px,3.4vw,40px);margin:0}
+.wizyt h2 span,.wizyt address b{color:var(--rm-mieta)}
+.wizyt address{font-style:normal;font-weight:700;font-size:20px;line-height:1.5;margin:24px 0;padding:20px 0;border:solid rgba(159,232,212,.3);border-width:1px 0}
+.wizyt address b{display:block}
+.wizyt address small{display:block;font-size:16px;font-weight:500;margin-top:6px}
+.wizyt p{margin:0 0 26px}
+.wizyt .akcje{gap:14px}
+.biuro .btn{--pr:159,232,212;font-size:16px;padding:16px 22px;background:var(--rm-mieta);color:var(--rm-tlo-3)}
+.biuro .btn:hover{background:#fff}
+.biuro .btn.szklo{animation:none;box-shadow:inset 0 0 0 2px rgba(159,232,212,.5);background:rgba(255,255,255,.07);color:#fff}
+.biuro .btn.szklo:hover{background:rgba(159,232,212,.18)}
+
 /* FORMULARZ */
 .form-g{display:grid;grid-template-columns:.85fr 1.15fr;gap:46px;align-items:start}
 .wybrane{background:var(--rm-jasne);border-radius:12px;padding:11px 15px;margin:0 0 18px;font-weight:700;font-size:15px}
@@ -220,6 +238,11 @@ footer a{color:var(--rm-mieta)}
   .droga .i3,.wybor .i3{width:112px;height:112px;margin:0;grid-row:span 2;align-self:center}
   .droga h3,.wybor b{align-self:end}
   .wybor{padding:12px 46px 12px 12px}
+  .biuro{display:block;min-height:0;padding:0 0 54px}
+  .biuro .f{position:relative;height:330px;inset:auto;object-position:24% 50%}
+  .biuro:after{background:linear-gradient(180deg,transparent 180px,var(--rm-tlo-3) 330px)}
+  .biuro .w{margin-top:-60px}
+  .wizyt{padding:28px 22px}.wizyt .btn{width:100%;text-align:center}
   .plan{flex-direction:column;align-items:stretch;text-align:center}
   .form{padding:22px 18px;min-height:400px}
   .form h3{font-size:22px}.wyb{gap:10px}.wyb button{padding:17px 13px;font-size:16px}
@@ -382,6 +405,16 @@ footer a{color:var(--rm-mieta)}
     </div>
     <div class="plan rv" id="plan"><p aria-live="polite">Prowadzimy sprzedaż od pierwszej rozmowy do przekazania kluczy.</p><a class="btn" href="#rozmowa">Umów rozmowę</a></div>
   </div>
+</section>
+
+<section class="biuro" id="biuro">
+  <img class="f" src="img/biuro-szerokie.webp" alt="Biuro RM Nieruchomości przy ul. Szarych Szeregów 2C w Elblągu" loading="lazy" width="2048" height="890">
+  <div class="w"><div class="wizyt rv">
+    <h2>Zapraszam do biura <span>na kawę</span></h2>
+    <address><b>Biuro RM Nieruchomości</b>ul. Szarych Szeregów 2C<br>82-300 Elbląg, 2.&nbsp;piętro<small>Od poniedziałku do piątku, od&nbsp;8:00 do&nbsp;17:00</small></address>
+    <p>Kawę i pytania biorę na siebie. Ty podaj adres i metraż, a ja sprawdzę, ile kupujący naprawdę zapłacili u notariusza za podobne nieruchomości w okolicy.</p>
+    <div class="akcje"><a class="btn" href="#rozmowa">Umów się na kawę</a><a class="btn szklo" href="https://www.google.com/maps/search/?api=1&amp;query=Szarych%20Szereg%C3%B3w%202C%2C%2082-300%20Elbl%C4%85g" target="_blank" rel="noopener">Prowadź do biura</a></div>
+  </div></div>
 </section>
 
 <section id="rozmowa" class="szare">
