@@ -6,6 +6,15 @@
 <meta name="robots" content="noindex">
 <title>Sprzedaż mieszkania lub domu w Elblągu i okolicach · Biuro RM Nieruchomości</title>
 <meta name="description" content="Zaczynamy od rozmowy o Twoim planie, dopiero potem jest cena i ogłoszenie. Zobacz trzy sprzedaże, filmy i opinie klientów Biura RM Nieruchomości.">
+<meta property="og:title" content="Na pierwsze spotkanie nie biorę aparatu. Biorę pytania.">
+<meta property="og:description" content="Sprzedaż mieszkań i domów, Elbląg i okolice. Zaczynamy od rozmowy o Twoim planie.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:url" content="https://wspolpraca.rmnieruchomosci.pl/">
+<meta property="og:image" content="https://wspolpraca.rmnieruchomosci.pl/img/og-wspolpraca.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Rafał Lenart, Biuro RM Nieruchomości, Elbląg">
 <link rel="icon" href="img/house_with_garden.webp">
 <meta name="theme-color" content="#0b2e23">
 <script>document.documentElement.classList.add('js')</script>
@@ -52,6 +61,8 @@ h1{font-size:clamp(35px,5.4vw,60px);font-weight:900;letter-spacing:-.01em}
 h1 span{color:var(--rm-ziel-przycisk);display:block}
 .lead{font-size:clamp(17px,2vw,20px);font-weight:500;margin:0 0 28px}
 .akcje{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.ocena{margin:20px 0 0;font-weight:700;font-size:16px}
+.ocena b{color:var(--rm-ziel-przycisk)}
 .scena{perspective:1100px;position:relative}
 .portret{position:relative;border:1px solid rgba(9,77,71,.16);border-radius:28px;box-shadow:var(--cien);transform-style:preserve-3d;transform:rotateY(var(--ry,-7deg)) rotateX(var(--rx,3deg));transition:transform .3s}
 .portret>img:first-child{border-radius:25px;width:100%}
@@ -185,7 +196,7 @@ cite{font-style:normal;font-weight:800;font-size:15px}
 .form{background:#fff;color:var(--rm-tekst);border:1px solid rgba(9,77,71,.16);border-radius:26px;padding:28px;box-shadow:var(--cien)}
 .form .et{display:block;font-weight:800;font-size:17px;margin:0 0 9px}
 .form h3{font-size:25px;font-weight:900;margin:0 0 18px;outline:0}
-.form{min-height:440px;display:flex;flex-direction:column}
+.form{scroll-margin-top:84px;min-height:440px;display:flex;flex-direction:column}
 .form [hidden]{display:none}
 .postep{display:flex;align-items:center;gap:14px;font-weight:700;font-size:15px;color:var(--rm-tekst-2);margin-bottom:22px;white-space:nowrap}
 .postep i{flex:1;height:8px;border-radius:8px;background:#dcebe6;overflow:hidden}
@@ -217,7 +228,9 @@ details p{margin:10px 0 0}
 .cookie div{display:flex;gap:10px;margin-top:12px}
 .cookie button{flex:1;font:inherit;font-weight:800;padding:12px;border-radius:12px;border:2px solid var(--rm-ziel-przycisk);background:#fff;color:var(--rm-ziel);cursor:pointer}
 footer{background:var(--rm-tlo-3);color:#cfd8d6;font-size:14px;padding:30px 0 100px}
-footer a{color:var(--rm-mieta)}
+footer a,#ck-zmien{color:var(--rm-mieta)}
+#ck-zmien{font:inherit;background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}
+footer .w{line-height:2}
 .mob{display:none}
 
 @media(max-width:860px){
@@ -270,7 +283,8 @@ footer a{color:var(--rm-mieta)}
         <div class="kicker rv">Sprzedaż mieszkań i domów · Elbląg i okolice</div>
         <h1 class="rv">Na pierwsze spotkanie nie biorę aparatu. <span>Biorę pytania.</span></h1>
         <p class="lead rv">Zdjęcia, dron i ogłoszenie przyjdą później. Najpierw chcę wiedzieć, po co sprzedajesz, na kiedy i co ma być potem. Od tego zależy cena, termin i cały plan sprzedaży.</p>
-        <div class="akcje rv"><a class="btn dzwon" href="tel:+48668169986"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02z"/></svg><span><small>Zadzwoń od razu</small>668 169 986</span></a><a class="btn drugi" href="#rozmowa">Umów rozmowę</a></div>
+        <div class="akcje rv"><a class="btn dzwon" href="tel:+48668169986"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02z"/></svg><span><small>Zadzwoń od razu</small>668 169 986</span></a><a class="btn drugi" href="#form">Umów rozmowę</a></div>
+        <p class="ocena rv"><b>★★★★★ 5,0</b> · 67 opinii w Google</p>
       </div>
       <div class="scena rv">
         <div class="portret" data-tilt="7">
@@ -300,19 +314,19 @@ footer a{color:var(--rm-mieta)}
     <p class="pod rv">W Elblągu duży metraż, cena wyższa niż w ogłoszeniu i mieszkanie do remontu. W Braniewie sprzedaż dla właścicieli, którzy mieszkają za granicą. Wszystkie z 2026 roku.</p>
     <div class="trzy">
       <article class="karta rv" data-tilt="5">
-        <p class="gdzie">ul. Słoneczna · 94,5 m²</p>
+        <p class="gdzie">ul. Słoneczna · 94,5&nbsp;m²</p>
         <h3>Duże, więc miało długo czekać</h3>
         <dl class="ceny"><div><dt>Cena ofertowa</dt><dd>719 000 zł</dd></div><div class="akt"><dt>Sprzedane za</dt><dd>719 000 zł</dd></div></dl>
         <p>„Obawiałem się, że znalezienie odpowiedniego kupca może trochę potrwać. Pan Rafał znalazł klienta jeszcze zanim ogłoszenie oficjalnie trafiło na rynek.” <b>Adrian, sprzedający</b></p>
       </article>
       <article class="karta rv" data-tilt="5" style="--d:.12s">
-        <p class="gdzie">ul. Fromborska · 46 m²</p>
+        <p class="gdzie">ul. Fromborska · 46&nbsp;m²</p>
         <h3>W akcie więcej niż w ofercie</h3>
         <dl class="ceny"><div><dt>Cena ofertowa</dt><dd>495 000 zł</dd></div><div class="akt"><dt>Sprzedane za</dt><dd>500 000 zł</dd></div></dl>
-        <p>Klienta znaleźliśmy po 50 dniach. Kwota w akcie notarialnym jest o 5 000 zł wyższa od ceny ofertowej.</p>
+        <p>Klienta znaleźliśmy po 50 dniach. Kwota w akcie notarialnym jest o 5&nbsp;000&nbsp;zł wyższa od ceny ofertowej.</p>
       </article>
       <article class="karta rv" data-tilt="5" style="--d:.24s">
-        <p class="gdzie">al. Piłsudskiego · 58 m²</p>
+        <p class="gdzie">al. Piłsudskiego · 58&nbsp;m²</p>
         <h3>Do remontu i w cenie ofertowej</h3>
         <dl class="ceny"><div><dt>Cena ofertowa</dt><dd>365 000 zł</dd></div><div class="akt"><dt>Sprzedane za</dt><dd>365 000 zł</dd></div></dl>
         <p>Klienta znaleźliśmy po 47 dniach. Stare wnętrze to dla części kupujących zaleta: urządzą je po swojemu.</p>
@@ -320,7 +334,7 @@ footer a{color:var(--rm-mieta)}
     </div>
     <article class="zagr rv">
       <div class="ciemne">
-        <p class="gdzie">Braniewo, ul. Armii Krajowej · 48,9 m²</p>
+        <p class="gdzie">Braniewo, ul. Armii Krajowej · 48,9&nbsp;m²</p>
         <h3>Właściciele za granicą, mieszkanie w Braniewie</h3>
         <p>Trzy pokoje do generalnego remontu i sprzedający, którzy mieszkają w innym kraju. Kredyt kupującego prowadził nasz ekspert kredytowy, więc na bieżąco wiedzieliśmy, na jakim etapie jest bank.</p>
         <p>Dla nas to normalna sprzedaż. Osobom z zagranicy pomagaliśmy już wiele razy.</p>
@@ -332,7 +346,7 @@ footer a{color:var(--rm-mieta)}
       </dl></div>
     </article>
     <p class="uw">Cena ofertowa to ostatnia cena przed sprzedażą. To wybrane przykłady, każda sprzedaż przebiega inaczej i wyniku nie obiecujemy z góry.</p>
-    <div class="cta rv"><a class="btn" href="#rozmowa">Umów rozmowę</a></div>
+    <div class="cta rv"><a class="btn" href="#form">Umów rozmowę</a></div>
   </div>
 </section>
 
@@ -350,7 +364,7 @@ footer a{color:var(--rm-mieta)}
       <a href="https://www.youtube.com/@rmnieruchomosci" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.3V8.7l5.8 3.3z"/></svg>YouTube</a>
       <a href="https://www.tiktok.com/@rmnieruchomosci" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M16.5 2h-3.4v13.4a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9.1a6.4 6.4 0 1 0 5.4 6.3V8.6A7.9 7.9 0 0 0 21 10V6.6a4.6 4.6 0 0 1-4.5-4.6z"/></svg>TikTok</a>
     </div>
-    <div class="cta rv"><a class="btn" href="#rozmowa">Umów rozmowę</a></div>
+    <div class="cta rv"><a class="btn" href="#form">Umów rozmowę</a></div>
   </div>
 </section>
 
@@ -368,12 +382,12 @@ footer a{color:var(--rm-mieta)}
     </div>
     <div class="cytaty">
       <blockquote class="rv"><p>„Mieszkanie udało się sprzedać w zaledwie 2–3 miesiące, dokładnie za ustaloną wcześniej kwotę.”</p><cite>Paweł Łastowski</cite></blockquote>
-      <blockquote class="rv"><p>„Najbardziej zaskakująca była możliwość zdalnego załatwienia sprawy, gdyż nie przebywam na terenie kraju.”</p><cite>Robert Lewandowski</cite></blockquote>
+      <blockquote class="rv"><p>„Najbardziej zaskakująca była możliwość zdalnego załatwienia sprawy, gdyż nie przebywam na terenie kraju.”</p><cite>Robert L.</cite></blockquote>
       <blockquote class="rv"><p>„Moje mieszkanie otrzymało świetne zdjęcia, ujęcia z drona, rzuty i aranżacje wnętrz, było nie do poznania.”</p><cite>Marcin Pszenny</cite></blockquote>
       <blockquote class="rv"><p>„Był ze mną aż do momentu przekazania kluczy, dbając o każdy szczegół.”</p><cite>Sławomir Bobko, sprzedaż domu</cite></blockquote>
     </div>
     <p class="uw">Fragmenty opinii z Google. <a href="https://rmnieruchomosci.pl/referencje/">Przeczytaj całe opinie</a></p>
-    <div class="cta rv"><a class="btn" href="#rozmowa">Umów rozmowę</a></div>
+    <div class="cta rv"><a class="btn" href="#form">Umów rozmowę</a></div>
   </div>
 </section>
 
@@ -390,7 +404,7 @@ footer a{color:var(--rm-mieta)}
       <div class="rv"><h3>Dogadamy się, jeśli</h3><ul><li>chcesz jednej osoby, która odpowiada za całą sprzedaż</li><li>wolisz cenę opartą na danych niż obietnicę</li><li>podpiszesz umowę na wyłączność</li></ul></div>
       <div class="rv"><h3>Lepiej poszukaj kogoś innego, jeśli</h3><ul><li>chcesz tylko wystawić ogłoszenie i czekać</li><li>wybierzesz biuro, które poda najwyższą kwotę bez pokrycia</li><li>chcesz dać ofertę kilku biurom naraz</li></ul></div>
     </div>
-    <div class="cta rv"><a class="btn" href="#rozmowa">Umów rozmowę</a></div>
+    <div class="cta rv"><a class="btn" href="#form">Umów rozmowę</a></div>
   </div>
 </section>
 
@@ -403,7 +417,7 @@ footer a{color:var(--rm-mieta)}
       <button type="button" class="wybor rv" data-karta data-w="zakup" aria-pressed="false"><span class="i3" data-ikona="dom"><img src="img/house_with_garden.webp" alt=""></span><b>Kupuję</b><span class="o">nowe mieszkanie lub dom</span></button>
       <button type="button" class="wybor rv" data-karta data-w="finansowanie" aria-pressed="false"><span class="i3" data-ikona="bank"><img src="img/bank.webp" alt=""></span><b>Finansuję</b><span class="o">zakup z ekspertem kredytowym</span></button>
     </div>
-    <div class="plan rv" id="plan"><p aria-live="polite">Prowadzimy sprzedaż od pierwszej rozmowy do przekazania kluczy.</p><a class="btn" href="#rozmowa">Umów rozmowę</a></div>
+    <div class="plan rv" id="plan"><p aria-live="polite">Prowadzimy sprzedaż od pierwszej rozmowy do przekazania kluczy.</p><a class="btn" href="#form">Umów rozmowę</a></div>
   </div>
 </section>
 
@@ -413,7 +427,7 @@ footer a{color:var(--rm-mieta)}
     <h2>Zapraszam do biura <span>na kawę</span></h2>
     <address><b>Biuro RM Nieruchomości</b>ul. Szarych Szeregów 2C<br>82-300 Elbląg, 2.&nbsp;piętro<small>Od poniedziałku do piątku, od&nbsp;8:00 do&nbsp;17:00</small></address>
     <p>Kawę i pytania biorę na siebie. Ty podaj adres i metraż, a ja sprawdzę, ile kupujący naprawdę zapłacili u notariusza za podobne nieruchomości w okolicy.</p>
-    <div class="akcje"><a class="btn" href="#rozmowa">Umów się na kawę</a><a class="btn szklo" href="https://www.google.com/maps/search/?api=1&amp;query=Szarych%20Szereg%C3%B3w%202C%2C%2082-300%20Elbl%C4%85g" target="_blank" rel="noopener">Prowadź do biura</a></div>
+    <div class="akcje"><a class="btn" href="#form">Umów się na kawę</a><a class="btn szklo" href="https://www.google.com/maps/search/?api=1&amp;query=Szarych%20Szereg%C3%B3w%202C%2C%2082-300%20Elbl%C4%85g" target="_blank" rel="noopener">Prowadź do biura</a></div>
   </div></div>
 </section>
 
@@ -438,7 +452,7 @@ footer a{color:var(--rm-mieta)}
       <button class="btn" type="submit">Umów rozmowę</button>
       <p class="blad" id="blad" role="alert"></p>
       <p class="ile24">Oddzwonimy w ciągu 24 godzin.</p>
-      <p class="drobne">Administratorem danych jest Biuro RMNieruchomości Sp. z o.o., ul. Szarych Szeregów 2C, Elbląg. Numer wykorzystamy do rozmowy o Twoim zgłoszeniu, zgodę możesz wycofać w każdej chwili. <a href="https://rmnieruchomosci.pl/polityka-prywatnosci/">Polityka prywatności</a></p>
+      <p class="drobne">Administratorem danych jest Biuro RM Nieruchomości Sp. z o.o., ul. Szarych Szeregów 2C, Elbląg. Numer wykorzystamy do rozmowy o Twoim zgłoszeniu, zgodę możesz wycofać w każdej chwili. <a href="https://rmnieruchomosci.pl/polityka-prywatnosci/">Polityka prywatności</a></p>
       </div>
       <button type="button" class="wstecz" id="wstecz" hidden>← Wróć do poprzedniego pytania</button>
     </form>
@@ -453,7 +467,7 @@ footer a{color:var(--rm-mieta)}
     <details class="rv"><summary>Czy stracę kontrolę nad sprzedażą?</summary><p>Nie. Cenę, jej zmianę i wybór kupującego zatwierdzasz Ty. Dostajesz od nas informacje o prezentacjach i o tym, co mówią oglądający.</p></details>
     <details class="rv"><summary>Mieszkanie ma kredyt albo jest po spadku. Czy to problem?</summary><p>Takie mieszkania też się sprzedaje. Na pierwszej rozmowie ustalimy, jakich dokumentów potrzeba i od czego zacząć.</p></details>
     <details class="rv"><summary>Mieszkam za granicą. Dam radę sprzedać?</summary><p>Tak, takie transakcje są u nas normą. Wielokrotnie pomogliśmy już osobom z zagranicy. Powiedz o tym na początku, a ustalimy, jakie dokumenty przygotować i czy przyjedziesz na akt, czy podpisze go Twój pełnomocnik.</p></details>
-    <div class="cta rv"><a class="btn" href="#rozmowa">Umów rozmowę</a></div>
+    <div class="cta rv"><a class="btn" href="#form">Umów rozmowę</a></div>
   </div>
 </section>
 
@@ -461,12 +475,12 @@ footer a{color:var(--rm-mieta)}
   <div class="w">
     <h2 class="rv">Aparat poczeka. <span style="color:var(--rm-mieta)">Najpierw porozmawiajmy.</span></h2>
     <p class="pod rv" style="margin-inline:auto">Powiesz mi, co chcesz osiągnąć, a ja powiem, jak bym to zrobił.</p>
-    <a class="btn" href="#rozmowa">Umów rozmowę</a>
+    <a class="btn" href="#form">Umów rozmowę</a>
   </div>
 </section>
 
-<footer><div class="w"><b style="color:#fff">Biuro RM Nieruchomości</b> · ul. Szarych Szeregów 2C, Elbląg · <a href="tel:+48668169986">668 169 986</a> · <a href="https://rmnieruchomosci.pl">rmnieruchomosci.pl</a><br>Usługi pośrednictwa kredytowego świadczą współpracujący z biurem pośrednicy kredytowi wpisani do rejestru KNF.<br><small>Ikony: Microsoft Fluent Emoji (licencja MIT).</small></div></footer>
-<div class="mob" id="mob"><a class="btn dzwon" href="tel:+48668169986"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02z"/></svg><span>Zadzwoń</span></a><a class="btn drugi" href="#rozmowa">Umów rozmowę</a></div>
+<footer><div class="w"><b style="color:#fff">Biuro RM Nieruchomości</b> · ul. Szarych Szeregów 2C, Elbląg · <a href="tel:+48668169986">668 169 986</a> · <a href="https://rmnieruchomosci.pl">rmnieruchomosci.pl</a><br>Usługi pośrednictwa kredytowego świadczą współpracujący z biurem pośrednicy kredytowi wpisani do rejestru KNF.<br><a href="https://rmnieruchomosci.pl/polityka-prywatnosci/">Polityka prywatności</a> · <button type="button" id="ck-zmien">Ustawienia cookies</button><br><small>Ikony: Microsoft Fluent Emoji (licencja MIT).</small></div></footer>
+<div class="mob" id="mob"><a class="btn dzwon" href="tel:+48668169986"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02z"/></svg><span>Zadzwoń</span></a><a class="btn drugi" href="#form">Umów rozmowę</a></div>
 
 <div class="cookie" id="cookie" hidden>Używamy plików cookie Meta, żeby mierzyć, czy nasze reklamy działają. Możesz się nie zgodzić, strona zadziała tak samo. <a href="https://rmnieruchomosci.pl/polityka-prywatnosci/">Polityka prywatności</a><div><button type="button" id="ck-tak">Zgadzam się</button><button type="button" id="ck-nie">Tylko niezbędne</button></div></div>
 
@@ -567,10 +581,13 @@ footer a{color:var(--rm-mieta)}
     !function(f,b,e,v,n,t,s){n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
     fbq('init','1686041022234729');fbq('track','PageView');
   }
+  // KLIK W TELEFON: liczony w Meta jako Contact, tylko po zgodzie
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a&&window.fbq)fbq('track','Contact',{content_name:'Strona sprzedaż'})});
   var ck=$('#cookie');
   if(pamiec('rm_cookie')==='tak')piksel();else if(!pamiec('rm_cookie'))ck.hidden=false;
-  $('#ck-tak').onclick=function(){pamiec('rm_cookie','tak');ck.hidden=true;piksel()};
-  $('#ck-nie').onclick=function(){pamiec('rm_cookie','nie');ck.hidden=true};
+  $('#ck-tak').onclick=function(){pamiec('rm_cookie','tak');ck.hidden=true;if(window.fbq)fbq('consent','grant');piksel()};
+  $('#ck-nie').onclick=function(){pamiec('rm_cookie','nie');ck.hidden=true;if(window.fbq){fbq('consent','revoke');['_fbp','_fbc'].forEach(function(n){['','; domain=.rmnieruchomosci.pl'].forEach(function(d){document.cookie=n+'=; Max-Age=0; path=/'+d})})}};
+  $('#ck-zmien').onclick=function(){ck.hidden=false;$('#ck-tak').focus()};
 })();
 </script>
 </body>
